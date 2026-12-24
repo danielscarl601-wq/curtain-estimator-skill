@@ -1,9 +1,23 @@
 ---
 name: curtain-estimator
-description: Estimate plain wide-width curtain fabric and optional sewing fees at a user-supplied rate. 适用于素色定高布的基础窗帘算料和加工费估算。Exclude production cutting, pattern matching and specialized pleat layouts.
+description: "Curtain fabric calculator by XPRO HOME. Estimate how much fabric you need for curtains or drapes from track width, drop and fullness. Check usable fabric height and calculate sewing costs at your own rate. 窗帘算料计算器，按轨道宽度、成品高度和褶皱倍数估算素色定高布用量，校验布高，按自填单价计算窗帘加工费。仅适用于基础预算，不支持拼接、对花或生产裁剪。"
 ---
 
-# Curtain estimator
+# Curtain Fabric Calculator · 窗帘用布与加工费估算
+
+[XPRO HOME](https://xprohomeshop.com/) · Estimate fabric in metres for a single panel or a pair of plain curtains. Add your own sewing rate per track metre, fabric metre or window.
+
+素色定高布做一窗对开帘，需要买几米布？输入轨道总宽、成品高、可用布高、褶皱倍数和预留量。可选按轨道米、用布米或每窗估算加工费。
+
+## Example · 算例
+
+A 3 m track at 2× fullness with 20 cm extra across both panels needs **6.2 m** of fabric. A 2.5 m drop with 30 cm total top and bottom allowance fits 2.8 m of usable height.
+
+轨道宽 3 米，2 倍褶皱，两片合计加宽 20 厘米，预计用布 **6.2 米**。成品高 2.5 米，每片上下共留 30 厘米，可用布高至少需要 2.8 米。
+
+These values illustrate one window. Never use them as defaults.
+
+## Estimation instructions
 
 Work in the user's language. Estimate one window and one layer per run. Confirm the fabric can run horizontally along the track. Stop for pattern matching, joins, fixed-width drops, specialist pleat spacing or cutting instructions.
 

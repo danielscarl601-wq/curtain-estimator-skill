@@ -1,6 +1,6 @@
 # Curtain Estimator · 窗帘算料与加工费估算
 
-**[English](#english) · [中文](#中文) · [XPRO HOME ↗](https://xprohomeshop.com/)**
+**[Skills.sh · View skill / 技能详情](https://skills.sh/danielscarl601-wq/curtain-estimator-skill/curtain-estimator) · [English](#english) · [中文](#中文) · [XPRO HOME ↗](https://xprohomeshop.com/)**
 
 ## English
 
