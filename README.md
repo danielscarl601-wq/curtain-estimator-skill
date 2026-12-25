@@ -1,4 +1,8 @@
-# Curtain Estimator · 窗帘算料与加工费估算
+# Curtain Estimator v1.0.0 · 窗帘算料与加工费估算
+
+**XPRO HOME** · Free curtain fabric calculator for Codex · 免费窗帘用布计算器
+
+[Free vs Pro · 版本对比](#editions) · [Run the demo · 运行演示](#demo) · [Request a Pro trial · 申请专业版试用](#trial)
 
 **[Skills.sh · View skill / 技能详情](https://skills.sh/danielscarl601-wq/curtain-estimator-skill/curtain-estimator) · [English](#english) · [中文](#中文) · [XPRO HOME ↗](https://xprohomeshop.com/)**
 
@@ -10,6 +14,8 @@ Estimate how many metres of plain, wide-width fabric you need for a curtain pair
 
 ### Install in Codex
 
+To opt out of CLI telemetry, run `export DISABLE_TELEMETRY=1` in Bash/Zsh or `$env:DISABLE_TELEMETRY="1"` in PowerShell before installing.
+
 1. Install [Python 3.9+](https://www.python.org/downloads/), [Node.js LTS](https://nodejs.org/) and [Git](https://git-scm.com/downloads). Review the [skill instructions](skills/curtain-estimator/SKILL.md) and [calculator](skills/curtain-estimator/scripts/estimate.py).
 2. Run this in a terminal to install for your Codex user across projects. Review any prompts before confirming.
 
@@ -19,7 +25,9 @@ npx skills add danielscarl601-wq/curtain-estimator-skill --skill curtain-estimat
 
 3. Open a new Codex chat, type `$curtain-estimator` and try the prompt below. If the skill is missing, restart Codex and check the folder shown below.
 
-**Manual install with Python only** · [Download the ZIP](https://github.com/danielscarl601-wq/curtain-estimator-skill/archive/refs/heads/main.zip), extract it and copy the entire `skills/curtain-estimator` folder into `~/.agents/skills/` (Windows: `%USERPROFILE%\.agents\skills\`). Create the parent folders if needed. Check that `~/.agents/skills/curtain-estimator/SKILL.md` and the adjacent `scripts/` folder exist. Choose one install method.
+**Manual install with Python only** · [Download the ZIP](https://github.com/danielscarl601-wq/curtain-estimator-skill/archive/refs/tags/v1.0.0.zip), extract it and copy the entire `skills/curtain-estimator` folder into `~/.agents/skills/` (Windows: `%USERPROFILE%\.agents\skills\`). Create the parent folders if needed. Check that `~/.agents/skills/curtain-estimator/SKILL.md` and the adjacent `scripts/` folder exist. Choose one install method.
+
+The CLI installs the current version. For exactly v1.0.0, use the ZIP above. In the skill folder, check that `SKILL.md` shows version `1.0.0`. The calculator runs locally. Your AI client may process prompts remotely, so use sample data when testing.
 
 ### Try it
 
@@ -54,6 +62,8 @@ Use for budgeting with fabric that runs horizontally along the track. Pattern ma
 
 ### 安装到 Codex
 
+如需关闭安装工具的遥测，安装前在 Bash/Zsh 运行 `export DISABLE_TELEMETRY=1`，或在 PowerShell 运行 `$env:DISABLE_TELEMETRY="1"`。
+
 1. 准备好 [Python 3.9 或更高版本](https://www.python.org/downloads/)、[Node.js 长期支持版](https://nodejs.org/)和 [Git](https://git-scm.com/downloads)。安装前可查看[技能说明](skills/curtain-estimator/SKILL.md)和[计算脚本](skills/curtain-estimator/scripts/estimate.py)。
 2. 在电脑终端粘贴以下命令，按提示确认。安装后当前用户可在多个 Codex 项目中使用。
 
@@ -63,7 +73,9 @@ npx skills add danielscarl601-wq/curtain-estimator-skill --skill curtain-estimat
 
 3. 打开 Codex 新会话，输入 `$curtain-estimator`，试试下面的例子。如果找不到技能，重启 Codex，并按下方路径检查文件。
 
-**也可以手动安装** · 已有 Python 的用户可跳过命令行安装。[下载 ZIP](https://github.com/danielscarl601-wq/curtain-estimator-skill/archive/refs/heads/main.zip) 并解压，把 `skills` 下的整个 `curtain-estimator` 文件夹复制到 Mac 或 Linux 的 `~/.agents/skills/`，Windows 则放在 `%USERPROFILE%\.agents\skills\`。目录不存在时可先创建。打开 `curtain-estimator` 后应直接看到 `SKILL.md` 和 `scripts` 文件夹。
+**也可以手动安装** · 已有 Python 的用户可跳过命令行安装。[下载 ZIP](https://github.com/danielscarl601-wq/curtain-estimator-skill/archive/refs/tags/v1.0.0.zip) 并解压，把 `skills` 下的整个 `curtain-estimator` 文件夹复制到 Mac 或 Linux 的 `~/.agents/skills/`，Windows 则放在 `%USERPROFILE%\.agents\skills\`。目录不存在时可先创建。打开 `curtain-estimator` 后应直接看到 `SKILL.md` 和 `scripts` 文件夹。
+
+命令行安装当前版本。如需固定使用 v1.0.0，请用上面的 ZIP，检查 `SKILL.md` 中的版本号。脚本在本地运行，AI 客户端可能将对话发送到云端，试用时请使用虚构数据。
 
 ### 复制这段话试算
 
@@ -86,6 +98,53 @@ npx skills add danielscarl601-wq/curtain-estimator-skill --skill curtain-estimat
 [访问 XPRO HOME 官网，了解定制窗帘](https://xprohomeshop.com/)
 
 ---
+
+<a id="editions"></a>
+## Free vs Pro · 免费版与专业版
+
+| Task · 需求 | Free v1.0.0 · 免费版 | Pro · 专业版内部试用 |
+|---|---|---|
+| Fabric · 用布 | Plain wide fabric, one window and layer per run · 素色定高布，逐窗逐层估算 | Multiple windows, selected fixed-width layouts and wave styles · 多窗录入，支持部分定宽试排和蛇形帘工艺 |
+| Quantity · 用料方式 | Estimate from measurements · 按尺寸估算 | Automatic or customer-specified · 自动算料或客户指定用料 |
+| Sewing cost · 加工费 | One rate you enter per estimate · 每次自填一种单价 | Itemized charges for authorized staff · 有权限的员工可分项计费 |
+| Customer settings · 客户约定 | Enter each time · 每次填写 | Restricted profiles · 按权限使用专属档案 |
+| Review · 复核 | Budget estimate · 预算参考 | Staff preview and manual confirmation by authorized reviewers · 员工预览，授权人员人工确认 |
+
+Pro availability depends on the fabric and heading. Fixed-width wave curtains require a supplied fabric quantity. Neither edition places a production order automatically.
+
+专业版支持范围取决于面料与工艺。定宽蛇形帘需提供指定用料。两种版本均不会自动下生产单。
+
+<a id="trial"></a>
+## Request a Pro trial · 申请专业版试用
+
+[Email a trial request · 邮件申请](mailto:info@xprohomeshop.com?subject=Curtain%20Estimator%20Pro%20Trial) · [XPRO HOME contact form · 官网联系表单](https://xprohomeshop.com/pages/contact)
+
+Pro is in internal testing. To ask about access, send the text below with your use case and reply email. Requests are reviewed individually. Please omit customer records, real orders and private rates.
+
+专业版目前处于内部试用阶段。可复制下方文字到官网表单，填写使用场景和回复邮箱。申请需人工审核，不会自动开通。请勿提交客户资料、真实订单或内部价格。
+
+> Curtain Estimator Pro Trial — I work in [role] and would like to test [workflow]. Please reply to [business email].
+
+> 窗帘算料专业版试用申请。我是［岗位］，希望试用［业务场景］，请回复至［工作邮箱］。
+
+<a id="demo"></a>
+## Run the demo · 运行演示
+
+From the repository root, run each example separately with Python 3. On Windows Command Prompt, replace `python3` with `py -3`. In PowerShell use `Get-Content -Raw examples/pair.json | py -3 skills/curtain-estimator/scripts/estimate.py`.
+
+在仓库根目录逐条运行。Windows 命令提示符可把 `python3` 换为 `py -3`。PowerShell 请使用上方管道写法，替换对应文件名。
+
+```sh
+python3 skills/curtain-estimator/scripts/estimate.py < examples/pair.json
+python3 skills/curtain-estimator/scripts/estimate.py < examples/single.json
+python3 skills/curtain-estimator/scripts/estimate.py < examples/height-check.json
+```
+
+| Example · 样例 | What to expect · 预期结果 |
+|---|---|
+| [Pair · 对开](examples/pair.json) | 6.2 m total, CNY 6.20 at a fictional rate · 两片合计 6.2 米，虚构费率演示 6.20 元 |
+| [Single · 单开](examples/single.json) | 1.6 m track, 1.75× fullness, 0.1 m extra → 2.9 m, fee omitted · 轨道宽 1.6 米，1.75 倍，另加 0.1 米，合计 2.9 米，不计费 |
+| [Height check · 布高不足](examples/height-check.json) | Needs 2.8 m, only 2.7 m usable. Expected error and nonzero exit · 需 2.8 米，仅可用 2.7 米，按预期报错并停止 |
 
 ### Run without Codex · 不用 Codex 直接试算
 

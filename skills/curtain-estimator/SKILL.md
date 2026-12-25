@@ -1,6 +1,9 @@
 ---
 name: curtain-estimator
-description: "Curtain fabric calculator by XPRO HOME. Estimate how much fabric you need for curtains or drapes from track width, drop and fullness. Check usable fabric height and calculate sewing costs at your own rate. 窗帘算料计算器，按轨道宽度、成品高度和褶皱倍数估算素色定高布用量，校验布高，按自填单价计算窗帘加工费。仅适用于基础预算，不支持拼接、对花或生产裁剪。"
+description: "Curtain fabric calculator and drapery estimator for plain wide-width fabric. Use for curtain yardage questions, track width, finished drop, fullness, fabric height checks and sewing cost estimates at user-supplied rates. Returns metres for a single panel or pair. 窗帘算料、窗帘用布计算器、素色定高布、单开对开、褶皱倍数、布高校验与窗帘加工费估算。"
+metadata:
+  version: "1.0.0"
+  author: "XPRO HOME"
 ---
 
 # Curtain Fabric Calculator · 窗帘用布与加工费估算
@@ -8,6 +11,10 @@ description: "Curtain fabric calculator by XPRO HOME. Estimate how much fabric y
 [XPRO HOME](https://xprohomeshop.com/) · Estimate fabric in metres for a single panel or a pair of plain curtains. Add your own sewing rate per track metre, fabric metre or window.
 
 素色定高布做一窗对开帘，需要买几米布？输入轨道总宽、成品高、可用布高、褶皱倍数和预留量。可选按轨道米、用布米或每窗估算加工费。
+
+Use this skill for budgeting. For fixed-width joining, wave curtains or production review, explain the limitation before estimating. Keep customer data and confidential prices out of examples.
+
+仅供预算。定宽拼幅、蛇形帘和生产复核超出免费版范围。请勿在演示中使用客户资料或内部单价。
 
 ## Example · 算例
 
